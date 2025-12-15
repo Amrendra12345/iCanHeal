@@ -1,7 +1,8 @@
 import BuildTools from "@/components/buildtools/BuildTools";
 import CardUpperEffect from "@/components/cardUpperEffect/CardUpperEffect";
 import DownloadAppCard from "@/components/downloadappcard/DownloadAppCard";
-import Hero from "@/components/hero/Hero";
+import DoctorHero from "@/components/hero/DoctorHero";
+
 
 import React from "react";
 
@@ -38,13 +39,13 @@ const toolData = [
 const page = () => {
   return (
     <>
-      <Hero
+      <DoctorHero
         title="Empower Your Practice with icanheal"
         subtitle="Join icanheal's doctor network to expand your impact, access smart tools, and support patients through their cancer and critical care journey, financially, medically, and emotionally."
-        bgImage="/assets/doctor_page_banner.png"
-        statsNumber="4k"
-        smallInfo="Doctors already simplifying critical care"
-        btnText="DOWNLOAD THE APP"
+            bgImage="/assets/doctor_page_banner.png"
+            statsNumber="4k"
+            smallInfo="Doctors already simplifying critical care"
+            btnText="DOWNLOAD THE APP"
       />
       <CardUpperEffect />
       <DownloadAppCard
